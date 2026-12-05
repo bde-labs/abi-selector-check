@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -t . -v
+python3 -B -m abi_selector_check samples/token-clean.json >/dev/null
+if find . -name __pycache__ | grep -q .; then echo "check: __pycache__ was created" >&2; exit 1; fi
+echo "check: ok"
