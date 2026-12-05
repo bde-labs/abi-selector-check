@@ -1,0 +1,8 @@
+[
+  {"type": "function", "name": "upgradeToAndCall", "inputs": [{"name": "newImplementation", "type": "address"}, {"name": "data", "type": "bytes"}], "outputs": [], "stateMutability": "payable"},
+  {"type": "function", "name": "admin", "inputs": [], "outputs": [{"name": "", "type": "address"}], "stateMutability": "view"},
+  {"type": "function", "name": "burn", "inputs": [{"name": "amount", "type": "uint256"}], "outputs": [], "stateMutability": "nonpayable"},
+  {"type": "function", "name": "owner", "inputs": [], "outputs": [{"name": "", "type": "address"}], "stateMutability": "view"},
+  {"type": "fallback", "stateMutability": "payable"},
+  {"type": "receive", "stateMutability": "payable"}
+]

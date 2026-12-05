@@ -1,0 +1,9 @@
+[
+  {"type": "function", "name": "f", "inputs": [{"name": "pairs", "type": "tuple[]", "components": [{"name": "a", "type": "uint256"}, {"name": "b", "type": "uint256"}]}, {"name": "to", "type": "address"}], "outputs": [], "stateMutability": "nonpayable"},
+  {"type": "function", "name": "swap", "inputs": [{"name": "key", "type": "tuple", "components": [{"name": "tokenIn", "type": "address"}, {"name": "tokenOut", "type": "address"}, {"name": "fee", "type": "uint24"}]}, {"name": "amountIn", "type": "uint256"}], "outputs": [], "stateMutability": "nonpayable"},
+  {"type": "function", "name": "odd", "inputs": [{"name": "x", "type": "uint7"}], "outputs": [], "stateMutability": "nonpayable"},
+  {"type": "function", "name": "wide", "inputs": [{"name": "x", "type": "bytes33"}], "outputs": [], "stateMutability": "nonpayable"},
+  {"type": "function", "name": "loose", "inputs": [{"name": "t", "type": "tuple"}], "outputs": [], "stateMutability": "nonpayable"},
+  {"type": "event", "name": "Log4", "inputs": [{"name": "a", "type": "uint256", "indexed": true}, {"name": "b", "type": "uint256", "indexed": true}, {"name": "c", "type": "uint256", "indexed": true}, {"name": "d", "type": "uint256", "indexed": true}], "anonymous": false},
+  {"type": "event", "name": "Raw", "inputs": [{"name": "a", "type": "bytes32", "indexed": true}], "anonymous": true}
+]
