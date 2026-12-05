@@ -1,0 +1,11 @@
+{
+"abi": [
+  {"type": "function", "name": "burn", "inputs": [{"name": "amount", "type": "uint256"}], "outputs": [], "stateMutability": "nonpayable"},
+  {"type": "function", "name": "collate_propagate_storage", "inputs": [{"name": "x", "type": "bytes16"}], "outputs": [], "stateMutability": "nonpayable"},
+  {"type": "function", "name": "gsf", "inputs": [], "outputs": [], "stateMutability": "nonpayable"},
+  {"type": "error", "name": "tgeo", "inputs": []},
+  {"type": "error", "name": "Error", "inputs": [{"name": "reason", "type": "string"}]},
+  {"type": "error", "name": "Unauthorized", "inputs": [{"name": "caller", "type": "address"}]}
+],
+"stated": {"Unauthorized": "0xffffffff"}
+}

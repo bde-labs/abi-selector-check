@@ -1,0 +1,6 @@
+{
+"abi": [
+  {"type": "function", "name": "transfer", "inputs": [{"name": "to", "type": "address"}, {"name": "amount", "type": "uint"}], "outputs": [], "stateMutability": "nonpayable"}
+],
+"stated": {"transfer": "0x6cb927d8"}
+}
